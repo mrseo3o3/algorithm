@@ -1,15 +1,11 @@
-package com.daxxjustin.algorithm.leetcode.easy.two_sum;
-
-import java.util.ArrayList;
 import java.util.Arrays;
 
 public class Main {
-    static void main() {
+    public static void main(String[] args) {
 
         int[] nums = new int[] {2, 7, 11, 15};
         int target = 13;
 
-        twoSum(nums, target);
         System.out.println(Arrays.toString(twoSum(nums, target)));
     }
     static
