@@ -7,3 +7,4 @@
 | 플랫폼 | 난이도 | 문제 |
 | --- | --- | --- |
 | LeetCode | Easy | [1. Two Sum](leetcode/easy/two-sum/README.md) |
+| LeetCode | Easy | [217. Contains Duplicate](leetcode/easy/contains-duplicate/README.md) |
