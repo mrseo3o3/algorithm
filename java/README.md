@@ -8,3 +8,4 @@
 | --- | --- | --- |
 | LeetCode | Easy | [1. Two Sum](leetcode/easy/two-sum/README.md) |
 | LeetCode | Easy | [217. Contains Duplicate](leetcode/easy/contains-duplicate/README.md) |
+| LeetCode | Easy | [242. Valid Anagram](leetcode/easy/valid-anagram/README.md) |
