@@ -10,3 +10,4 @@
 | LeetCode | Easy | [217. Contains Duplicate](leetcode/easy/contains-duplicate/README.md) |
 | LeetCode | Easy | [242. Valid Anagram](leetcode/easy/valid-anagram/README.md) |
 | LeetCode | Easy | [20. Valid Parentheses](leetcode/easy/valid-parentheses/README.md) |
+| LeetCode | Easy | [1047. Remove All Adjacent Duplicates In String](leetcode/easy/remove-duplicate/README.md) |
