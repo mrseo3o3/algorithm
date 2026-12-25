@@ -12,3 +12,4 @@
 | LeetCode | Easy | [20. Valid Parentheses](leetcode/easy/valid-parentheses/README.md) |
 | LeetCode | Easy | [1047. Remove All Adjacent Duplicates In String](leetcode/easy/remove-duplicate/README.md) |
 | LeetCode | Easy | [232. Implement Queue using Stacks](leetcode/easy/my-queue/README.md) |
+| LeetCode | Easy | [933. Number of Recent Calls](leetcode/easy/recent-counter/README.md) |
