@@ -14,3 +14,4 @@
 | LeetCode | Easy | [232. Implement Queue using Stacks](leetcode/easy/my-queue/README.md) |
 | LeetCode | Easy | [933. Number of Recent Calls](leetcode/easy/recent-counter/README.md) |
 | LeetCode | Easy | [643. Maximum Average Subarray I](leetcode/easy/find-max-average/README.md) |
+| LeetCode | Easy | [1876. Substrings of Size Three with Distinct Characters](leetcode/easy/count-good-substrings/README.md) |
