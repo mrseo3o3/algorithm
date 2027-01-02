@@ -16,3 +16,4 @@
 | LeetCode | Easy | [643. Maximum Average Subarray I](leetcode/easy/find-max-average/README.md) |
 | LeetCode | Easy | [1876. Substrings of Size Three with Distinct Characters](leetcode/easy/count-good-substrings/README.md) |
 | LeetCode | Easy | [2379. Minimum Recolors to Get K Consecutive Black Blocks](leetcode/easy/minimum-recolors/README.md) |
+| LeetCode | Easy | [1652. Defuse the Bomb](leetcode/easy/decrypt/README.md) |
